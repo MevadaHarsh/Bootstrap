@@ -1,0 +1,1607 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORGANIC</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://kit.fontawesome.com/e7fd025b63.js" crossorigin="anonymous"></script>
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        .items ul {
+            display: flex;
+            gap: 20px;
+            list-style-type: none;
+            margin: 0;
+        }
+
+        .items ul li a {
+            color: gray;
+            font-size: 20px;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+        }
+
+        .bt-g {
+            background-color: #6bb252;
+            color: white;
+        }
+
+        .bt-g:hover {
+            background-color: #f7a422;
+            color: white;
+        }
+
+        .colpse-a p a {
+            text-decoration: none;
+            color: black;
+        }
+
+        .colpse-a p {
+            border-bottom: 1px dashed gray;
+            padding: 10px;
+            display: flex;
+            gap: 20px;
+        }
+
+        .hd {
+            display: none;
+        }
+
+        @media screen and (max-width: 768px) {
+            .nv {
+                flex-direction: column;
+                display: flex;
+                align-items: center;
+            }
+
+            .gp {
+                gap: 20px;
+            }
+        }
+
+        .bg {
+            background-image: url("ASSET/bg-img.jpg");
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            background-position: center;
+
+            width: 100%;
+        }
+
+        .ct a {
+            text-decoration: none;
+            color: black;
+        }
+
+        .ct a img {
+            width: 140px;
+        }
+
+        .bi-star-fill {
+            color: gold;
+        }
+
+        .bi-star-half {
+            color: gold;
+        }
+
+        .hd {
+            display: none !important;
+        }
+
+        .main:hover .hd {
+            display: inline-block !important;
+        }
+
+        .main:hover {
+            box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.3);
+        }
+
+        .dbg {
+            background-image: url("ASSET/dbg.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+
+        .searches {
+            background-color: #fcf7eb;
+            border: 0;
+        }
+
+        .ft ul {
+            padding: 0px;
+            margin-bottom: 10px;
+        }
+
+        .ft ul li {
+            list-style-type: none;
+        }
+
+        .ft ul li a {
+            text-decoration: none;
+            color: gray;
+        }
+
+        .ftb p a {
+            color: black;
+
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-light" style="background-color: white;">
+        <div class="container-fluid nv gap-3 py-2 px-5">
+            <div>
+                <a class="navbar-brand" href="">
+                    <img src="ASSET/logo.svg" alt="ORGANIC logo">
+                </a>
+
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#demo"
+                    aria-controls="demo">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="offcanvas offcanvas-start" id="demo">
+                    <div class="offcanvas-header">
+                        <h6 class="offcanvas-title">MENU</h6>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+                    </div>
+                    <div class="offcanvas-body colpse-a">
+                        <p>
+
+                            <i class="bi bi-droplet"></i>
+                            <a href="#">Fruits and vegetables</a>
+                        </p>
+                        <p>
+                            <i class="bi bi-egg-fried"></i>
+                            <a href="#">Dairy and Eggs</a>
+                        </p>
+                        <p>
+                            <i class="fa-solid fa-drumstick-bite" style="color: rgb(0, 0, 0);"></i>
+                            <a href="#">Meat and Poultry</a>
+                        </p>
+                        <p>
+                            <i class="fa-solid fa-fish" style="color: rgb(0, 0, 0);"></i>
+                            <a href="#">Seafood</a>
+                        </p>
+                        <p>
+                            <i class="fa-solid fa-bread-slice" style="color: rgb(0, 0, 0);"></i>
+                            <a href="#">Bakery and Bread</a>
+                        </p>
+                        <p>
+                            <i class="fa-solid fa-cookie-bite" style="color: rgb(0, 0, 0);"></i>
+                            <a href="#">Canned Goods</a>
+                        </p>
+                        <p>
+                            <i class="fa-solid fa-ice-cream" style="color: rgb(0, 0, 0);"></i>
+                            <a href="#">Frozen Foods</a>
+                        </p>
+                        <p>
+                            <i class="fa-solid fa-mug-saucer" style="color: rgb(0, 0, 0);"></i>
+                            <a href="#">Beverages</a>
+                        </p>
+                        <p>
+                            <i class="fa-solid fa-bread-slice" style="color: rgb(0, 0, 0);"></i>
+                            <a href="#">Breakfast Foods</a>
+                        </p>
+                        <!-- // -->
+                        <p>
+                            <i class="fa-solid fa-stroopwafel" style="color: rgb(0, 0, 0);"></i>
+                            <a href="#">Snacks and Chips</a>
+                        </p>
+                        <p>
+                            <i class="fa-solid fa-mortar-pestle" style="color: rgb(0, 0, 0);"></i>
+                            <a href="#">Spices and Seasonings</a>
+                        </p>
+                        <p>
+                            <i class="fa-solid fa-child" style="color: rgb(0, 0, 0);"></i>
+                            <a href="#">Baby Food and Formula</a>
+                        </p>
+                        <p>
+                            <i class="fa-solid fa-bed-pulse" style="color: rgb(0, 0, 0);"></i>
+                            <a href="#">Health and Wellness</a>
+                        </p>
+                        <p>
+                            <i class="fa-solid fa-house-user" style="color: rgb(0, 0, 0);"></i>
+                            <a href="#">Household Supplies</a>
+                        </p>
+                        <p>
+                            <i class="fa-solid fa-user-plus" style="color: rgb(0, 0, 0);"></i>
+                            <a href="#">Personal Care</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-light">
+                <div class="input-group">
+                    <button type="button" class="btn dropdown-toggle" data-bs-toggle="dropdown">
+                        All Categories
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Groceries</a></li>
+                        <li><a class="dropdown-item" href="#">Drinks</a></li>
+                        <li><a class="dropdown-item" href="#">Chocolates</a></li>
+                    </ul>
+                    <input type="text" class="form-control rounded" placeholder="Search for more than 20,000 products">
+                    <span class="input-group-text">
+                        <i class="bi bi-search"></i>
+                    </span>
+                </div>
+            </div>
+
+
+            <ul class="navbar-nav d-flex flex-row gap-3">
+                <li class="nav-item">
+                    <a class="nav-link" href="#" style="color: black;">HOME</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"
+                        style="color: black;">PAGES</a>
+                </li>
+
+
+                <!-- <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">ABOUT US</a></li>
+                            <li><a class="dropdown-item" href="#">SHOP</a></li>
+                            <li><a class="dropdown-item" href="#">SINGLE PRODUCT</a></li>
+                            <li><a class="dropdown-item" href="#">CART</a></li>
+                            <li><a class="dropdown-item" href="#">CHECKOUT</a></li>
+                            <li><a class="dropdown-item" href="#">BLOG</a></li>
+                            <li><a class="dropdown-item" href="#">SINGLE POST</a></li>
+                            <li><a class="dropdown-item" href="#">STYLES</a></li>
+                            <li><a class="dropdown-item" href="#">CONTACT</a></li>
+                            <li><a class="dropdown-item" href="#">THANK YOU</a></li>
+                            <li><a class="dropdown-item" href="#">MY ACCOUNT</a></li>
+                            <li><a class="dropdown-item" href="#">404 ERROR</a></li>
+                        </ul> -->
+            </ul>
+
+            <div class="items">
+                <ul>
+                    <li>
+                        <a href="#"><i class="bi bi-person-circle"></i></a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="bi bi-bookmark-dash"></i></a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="bi bi-basket"></i></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <section class="bg">
+        <div class="container-lg">
+            <div class="row gap-2">
+                <div class="col-md-6 mt-5 pt-5">
+                    <h1 class="display-4 fw-medium"><span style="color: #6bb252;" class="fw-bold">Organic</span> Foods
+                        at your</h1>
+                    <h1 class="fw-bold display-4">Doorsteps</h1>
+                    <p class="text-muted my-4">Dignissim massa diam elementum</p>
+
+
+                    <div class="d-flex gap-3">
+                        <a href="#" class="btn bt-g rounded-pill py-3 px-4">START SHOPPING</a>
+                        <a href="#" class="btn btn-dark rounded-pill py-3 px-4">JOIN NOW</a>
+                    </div>
+
+
+                    <div class="row my-5">
+                        <div class="col">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <p class="fw-bold h2">14k+</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <p>PRODUCT VARIETIES</p>
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <p class="fw-bold h2">50k+</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <p>HAPPY CUSTOMERS</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <p class="fw-bold h2">10+</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <p>STORE LOCATIONS</p>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-4 p-3" style="background-color: #6bb252; color: white;">
+                    <div class="row">
+                        <div class="col-md-3">
+                            <i class="bi bi-arrow-clockwise" style="font-size: 50px;"></i>
+                        </div>
+                        <div class="col-md-9">
+                            <p class="fw-bold">Fresh from farm</p>
+                            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 p-3" style="background-color: #364127; color: white;">
+                    <div class="row">
+                        <div class="col-md-3">
+                            <i class="bi bi-tree" style="font-size: 50px;"></i>
+                        </div>
+                        <div class="col-md-9">
+                            <p class="fw-bold">100% Organic</p>
+                            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 p-3" style="background-color: #f95f09; color: white;">
+                    <div class="row">
+                        <div class="col-md-3">
+                            <i class="bi bi-truck" style="font-size: 50px;"></i>
+                        </div>
+                        <div class="col-md-9">
+                            <p class="fw-bold">Free Delivery</p>
+                            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section style="overflow: hidden;">
+        <div class="container-lg">
+            <div class="row">
+                <div class="col-md-12 my-4 d-flex justify-content-between align-items-center flex-wrap">
+                    <h3 class="fw-bold">Category</h3>
+                    <div class="d-flex gap-2 ">
+                        <button class="btn bt-g">VIEW All</button>
+                        <div class="swiper">
+                            <button class="btn btn-light disabled"><i class="bi bi-chevron-left"></i></button>
+                            <button class="btn btn-light "><i class="bi bi-chevron-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="d-flex gap-4 ct">
+                <a href="#" class="nav-links ">
+                    <img src="ASSET/Category/1.jpg" alt="" class="rounded-circle">
+                    <p class="text-center">Fruits & Vegetables</p>
+                </a>
+                <a href="#" class="nav-links">
+                    <img src="ASSET/Category/2.jpg" alt="" class="rounded-circle">
+                    <p class="text-center">Breads & Sweets</p>
+                </a>
+                <a href="#" class="nav-links">
+                    <img src="ASSET/Category/3.jpg" alt="" class="rounded-circle">
+                    <p class="text-center">Fruits & Vegetables</p>
+                </a>
+                <a href="#" class="nav-links">
+                    <img src="ASSET/Category/4.jpg" alt="" class="rounded-circle">
+                    <p class="text-center">Beverages</p>
+                </a>
+                <a href="#" class="nav-links">
+                    <img src="ASSET/Category/5.jpg" alt="" class="rounded-circle">
+                    <p class="text-center">Meat Products</p>
+                </a>
+                <a href="#" class="nav-links">
+                    <img src="ASSET/Category/6.jpg" alt="" class="rounded-circle">
+                    <p class="text-center">Breads</p>
+                </a>
+                <a href="#" class="nav-links">
+                    <img src="ASSET/Category/7.jpg" alt="" class="rounded-circle">
+                    <p class="text-center">Fruits & Veges</p>
+                </a>
+                <a href="#" class="nav-links">
+                    <img src="ASSET/Category/8.jpg" alt="" class="rounded-circle">
+                    <p class="text-center">Breads & Sweets</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container-lg">
+            <div class="row">
+                <div class="col-md-12 mb-4 mt-5 d-flex justify-content-between align-items-center flex-wrap">
+                    <h3 class="fw-bold">Best Selling Products</h3>
+                    <button class="btn bt-g">VIEW All</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <div class="row my-5">
+                <div class="col-md-12">
+                    <div class="row gap-4 d-flex justify-content-center">
+                        <div class="col-md-3 d-flex flex-column align-items-center main p-2"
+                            style="width:300px; height:400px;">
+                            <img src="ASSET/Product/1.png" alt="" class="mt-3">
+                            <div class="d-flex flex-column align-items-center">
+                                <div>
+                                    <p>Whole Wheat sandwich Bread</p>
+                                </div>
+                                <div class="d-flex gap-2 align-items-center">
+                                    <div class="star">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-half"></i>
+                                    </div>
+                                    <span>(222)</span>
+                                </div>
+                                <div class="d-flex align-items-center gap-3 mt-2">
+                                    <p><del>$24.00</del></p>
+                                    <p class="fw-bold">$18.00</p>
+                                    <p class="border border-1 text-muted px-2" style="font-size:14px;">10% OFF</p>
+                                </div>
+                                <div class="d-flex g hd">
+                                    <div style="display:inline-block;">
+                                        <form action="">
+                                            <input type="number" class="form-control" value="1" style="width: 60px;"
+                                                min="0" max="10">
+                                        </form>
+                                    </div>
+                                    <button class="btn bt-g">
+                                        <i class="bi bi-cart"></i> Add to Cart
+                                    </button>
+                                    <button class="btn btn-light border border-2">
+                                        <i class="bi bi-heart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="col-md-3 d-flex flex-column align-items-center main p-2"
+                            style="width:300px; height:400px;">
+                            <img src="ASSET/Product/2.png" alt="" class="mt-3">
+                            <div class="d-flex flex-column align-items-center">
+                                <div>
+                                    <p>Whole Wheat sandwich Bread</p>
+                                </div>
+                                <div class="d-flex gap-2 align-items-center">
+                                    <div class="star">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-half"></i>
+                                    </div>
+                                    <span>(222)</span>
+                                </div>
+                                <div class="d-flex align-items-center gap-3 mt-2">
+                                    <p><del>$24.00</del></p>
+                                    <p class="fw-bold">$18.00</p>
+                                    <p class="border border-1 text-muted px-2" style="font-size:14px;">10% OFF</p>
+                                </div>
+                                <div class="d-flex g hd">
+                                    <div style="display:inline-block;">
+                                        <form action="">
+                                            <input type="number" class="form-control" value="1" style="width: 60px;"
+                                                min="0" max="10">
+                                        </form>
+                                    </div>
+                                    <button class="btn bt-g">
+                                        <i class="bi bi-cart"></i> Add to Cart
+                                    </button>
+                                    <button class="btn btn-light border border-2">
+                                        <i class="bi bi-heart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="col-md-3 d-flex flex-column align-items-center main p-2"
+                            style="width:300px; height:400px;">
+                            <img src="ASSET/Product/3.png" alt="" class="mt-3">
+                            <div class="d-flex flex-column align-items-center">
+                                <div>
+                                    <p>Whole Wheat sandwich Bread</p>
+                                </div>
+                                <div class="d-flex gap-2 align-items-center">
+                                    <div class="star">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-half"></i>
+                                    </div>
+                                    <span>(222)</span>
+                                </div>
+                                <div class="d-flex align-items-center gap-3 mt-2">
+                                    <p><del>$24.00</del></p>
+                                    <p class="fw-bold">$18.00</p>
+                                    <p class="border border-1 text-muted px-2" style="font-size:14px;">10% OFF</p>
+                                </div>
+                                <div class="d-flex g hd">
+                                    <div style="display:inline-block;">
+                                        <form action="">
+                                            <input type="number" class="form-control" value="1" style="width: 60px;"
+                                                min="0" max="10">
+                                        </form>
+                                    </div>
+                                    <button class="btn bt-g">
+                                        <i class="bi bi-cart"></i> Add to Cart
+                                    </button>
+                                    <button class="btn btn-light border border-2">
+                                        <i class="bi bi-heart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="col-md-3 d-flex flex-column align-items-center main p-2"
+                            style="width:300px; height:400px;">
+                            <img src="ASSET/Product/4.png" alt="" class="mt-3 mb-2">
+                            <div class="d-flex flex-column align-items-center mt-5">
+                                <div>
+                                    <p>Whole Wheat sandwich Bread</p>
+                                </div>
+                                <div class="d-flex gap-2 align-items-center">
+                                    <div class="star">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-half"></i>
+                                    </div>
+                                    <span>(222)</span>
+                                </div>
+                                <div class="d-flex align-items-center gap-3 mt-2">
+                                    <p><del>$24.00</del></p>
+                                    <p class="fw-bold">$18.00</p>
+                                    <p class="border border-1 text-muted px-2" style="font-size:14px;">10% OFF</p>
+                                </div>
+                                <div class="d-flex g hd">
+                                    <div style="display:inline-block;">
+                                        <form action="">
+                                            <input type="number" class="form-control" value="1" style="width: 60px;"
+                                                min="0" max="10">
+                                        </form>
+                                    </div>
+                                    <button class="btn bt-g">
+                                        <i class="bi bi-cart"></i> Add to Cart
+                                    </button>
+                                    <button class="btn btn-light border border-2">
+                                        <i class="bi bi-heart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="row gap-4 d-flex justify-content-center">
+                            <div class="col-md-3 d-flex flex-column align-items-center main p-2"
+                                style="width:300px; height:400px;">
+                                <img src="ASSET/Product/5.png" alt="" class="mt-3">
+                                <div class="d-flex flex-column align-items-center">
+                                    <div>
+                                        <p>Whole Wheat sandwich Bread</p>
+                                    </div>
+                                    <div class="d-flex gap-2 align-items-center">
+                                        <div class="star">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-half"></i>
+                                        </div>
+                                        <span>(222)</span>
+                                    </div>
+                                    <div class="d-flex align-items-center gap-3 mt-2">
+                                        <p><del>$24.00</del></p>
+                                        <p class="fw-bold">$18.00</p>
+                                        <p class="border border-1 text-muted px-2" style="font-size:14px;">10% OFF</p>
+                                    </div>
+                                    <div class="d-flex g hd">
+                                        <div style="display:inline-block;">
+                                            <form action="">
+                                                <input type="number" class="form-control" value="1" style="width: 60px;"
+                                                    min="0" max="10">
+                                            </form>
+                                        </div>
+                                        <button class="btn bt-g">
+                                            <i class="bi bi-cart"></i> Add to Cart
+                                        </button>
+                                        <button class="btn btn-light border border-2">
+                                            <i class="bi bi-heart"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="col-md-3 d-flex flex-column align-items-center main p-2"
+                                style="width:300px; height:400px;">
+                                <img src="ASSET/Product/6.png" alt="" class="mt-3">
+                                <div class="d-flex flex-column align-items-center">
+                                    <div>
+                                        <p>Whole Wheat sandwich Bread</p>
+                                    </div>
+                                    <div class="d-flex gap-2 align-items-center">
+                                        <div class="star">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-half"></i>
+                                        </div>
+                                        <span>(222)</span>
+                                    </div>
+                                    <div class="d-flex align-items-center gap-3 mt-2">
+                                        <p><del>$24.00</del></p>
+                                        <p class="fw-bold">$18.00</p>
+                                        <p class="border border-1 text-muted px-2" style="font-size:14px;">10% OFF</p>
+                                    </div>
+                                    <div class="d-flex g hd">
+                                        <div style="display:inline-block;">
+                                            <form action="">
+                                                <input type="number" class="form-control" value="1" style="width: 60px;"
+                                                    min="0" max="10">
+                                            </form>
+                                        </div>
+                                        <button class="btn bt-g">
+                                            <i class="bi bi-cart"></i> Add to Cart
+                                        </button>
+                                        <button class="btn btn-light border border-2">
+                                            <i class="bi bi-heart"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="col-md-3 d-flex flex-column align-items-center main p-2"
+                                style="width:300px; height:400px;">
+                                <img src="ASSET/Product/7.png" alt="" class="mt-3">
+                                <div class="d-flex flex-column align-items-center">
+                                    <div>
+                                        <p>Whole Wheat sandwich Bread</p>
+                                    </div>
+                                    <div class="d-flex gap-2 align-items-center">
+                                        <div class="star">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-half"></i>
+                                        </div>
+                                        <span>(222)</span>
+                                    </div>
+                                    <div class="d-flex align-items-center gap-3 mt-2">
+                                        <p><del>$24.00</del></p>
+                                        <p class="fw-bold">$18.00</p>
+                                        <p class="border border-1 text-muted px-2" style="font-size:14px;">10% OFF</p>
+                                    </div>
+                                    <div class="d-flex g hd">
+                                        <div style="display:inline-block;">
+                                            <form action="">
+                                                <input type="number" class="form-control" value="1" style="width: 60px;"
+                                                    min="0" max="10">
+                                            </form>
+                                        </div>
+                                        <button class="btn bt-g">
+                                            <i class="bi bi-cart"></i> Add to Cart
+                                        </button>
+                                        <button class="btn btn-light border border-2">
+                                            <i class="bi bi-heart"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="col-md-3 d-flex flex-column align-items-center main p-2"
+                                style="width:300px; height:400px;">
+                                <img src="ASSET/Product/8.png" alt="" class="mt-3">
+                                <div class="d-flex flex-column align-items-center">
+                                    <div>
+                                        <p>Whole Wheat sandwich Bread</p>
+                                    </div>
+                                    <div class="d-flex gap-2 align-items-center">
+                                        <div class="star">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-half"></i>
+                                        </div>
+                                        <span>(222)</span>
+                                    </div>
+                                    <div class="d-flex align-items-center gap-3 mt-2">
+                                        <p><del>$24.00</del></p>
+                                        <p class="fw-bold">$18.00</p>
+                                        <p class="border border-1 text-muted px-2" style="font-size:14px;">10% OFF</p>
+                                    </div>
+                                    <div class="d-flex g hd">
+                                        <div style="display:inline-block;">
+                                            <form action="">
+                                                <input type="number" class="form-control" value="1" style="width: 60px;"
+                                                    min="0" max="10">
+                                            </form>
+                                        </div>
+                                        <button class="btn bt-g">
+                                            <i class="bi bi-cart"></i> Add to Cart
+                                        </button>
+                                        <button class="btn btn-light border border-2">
+                                            <i class="bi bi-heart"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <div class="row gp">
+                <div class="col-md-7">
+                    <div style="background-image: url('ASSET/Banner/apple.jpg'); background-size: cover; background-position: center; height: 400px; "
+                        class="p-5 text-light d-flex align-items-center">
+                        <div>
+                            <p class="fw-bold h3">Items on SALE</p>
+                            <p class="">Discounts up to 30%</p>
+                            <span href="#" class="border-bottom rounded-0 text-light fw-bold">SHOP NOW</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <div class="d-flex flex-column gap-4" style="height: 400px;">
+                        <div style="background-image: url('ASSET/Banner/tom.jpg'); background-size: cover; background-position: center;"
+                            class="p-4 text-light d-flex align-items-center h-50">
+                            <div>
+                                <p class="fw-bold h3">Combo Offer</p>
+                                <p class="">Discounts up to 50%</p>
+                                <span href="#" class="border-bottom rounded-0 text-light fw-bold">SHOP NOW</span>
+                            </div>
+                        </div>
+                        <div style="background-image: url('ASSET/Banner/veg.jpg'); background-size: cover; background-position: center; "
+                            class="p-4 text-light d-flex align-items-center h-50">
+                            <div>
+                                <p class="fw-bold h3">Discount Coupons</p>
+                                <p class="">Discounts up to 40%</p>
+                                <span href="#" class="border-bottom rounded-0 text-light fw-bold">SHOP NOW</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container-lg">
+            <div class="row">
+                <div class="col-md-12 my-4 d-flex justify-content-between align-items-center flex-wrap">
+                    <h3 class="fw-bold">Featured Products</h3>
+                    <div class="d-flex gap-2">
+                        <button class="btn bt-g">VIEW All</button>
+                        <div class="swiper">
+                            <button class="btn btn-light disabled"><i class="bi bi-chevron-left"></i></button>
+                            <button class="btn btn-light "><i class="bi bi-chevron-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row gap-4 d-flex justify-content-center p-3" style="overflow: hidden; height: 450px;">
+                <div class="col-md-3 d-flex flex-column align-items-center main p-2" style="width:300px; height:400px;">
+                    <img src="ASSET/Product/8.png" alt="" class="mt-3">
+                    <div class="d-flex flex-column align-items-center">
+                        <div>
+                            <p>Whole Wheat sandwich Bread</p>
+                        </div>
+                        <div class="d-flex gap-2 align-items-center">
+                            <div class="star">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                            </div>
+                            <span>(222)</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 mt-2">
+                            <p><del>$24.00</del></p>
+                            <p class="fw-bold">$18.00</p>
+                            <p class="border border-1 text-muted px-2" style="font-size:14px;">10% OFF</p>
+                        </div>
+                        <div class="d-flex g hd">
+                            <div style="display:inline-block;">
+                                <form action="">
+                                    <input type="number" class="form-control" value="1" style="width: 60px;" min="0"
+                                        max="10">
+                                </form>
+                            </div>
+                            <button class="btn bt-g">
+                                <i class="bi bi-cart"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-light border border-2">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-3 d-flex flex-column align-items-center main p-2" style="width:300px; height:400px;">
+                    <img src="ASSET/Product/7.png" alt="" class="mt-3">
+                    <div class="d-flex flex-column align-items-center">
+                        <div>
+                            <p>Whole Wheat sandwich Bread</p>
+                        </div>
+                        <div class="d-flex gap-2 align-items-center">
+                            <div class="star">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                            </div>
+                            <span>(222)</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 mt-2">
+                            <p><del>$24.00</del></p>
+                            <p class="fw-bold">$18.00</p>
+                            <p class="border border-1 text-muted px-2" style="font-size:14px;">10% OFF</p>
+                        </div>
+                        <div class="d-flex g hd">
+                            <div style="display:inline-block;">
+                                <form action="">
+                                    <input type="number" class="form-control" value="1" style="width: 60px;" min="0"
+                                        max="10">
+                                </form>
+                            </div>
+                            <button class="btn bt-g">
+                                <i class="bi bi-cart"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-light border border-2">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-3 d-flex flex-column align-items-center main p-2" style="width:300px; height:400px;">
+                    <img src="ASSET/Product/9.png" alt="" class="mt-3">
+                    <div class="d-flex flex-column align-items-center">
+                        <div>
+                            <p>Whole Wheat sandwich Bread</p>
+                        </div>
+                        <div class="d-flex gap-2 align-items-center">
+                            <div class="star">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                            </div>
+                            <span>(222)</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 mt-2">
+                            <p><del>$24.00</del></p>
+                            <p class="fw-bold">$18.00</p>
+                            <p class="border border-1 text-muted px-2" style="font-size:14px;">10% OFF</p>
+                        </div>
+                        <div class="d-flex g hd">
+                            <div style="display:inline-block;">
+                                <form action="">
+                                    <input type="number" class="form-control" value="1" style="width: 60px;" min="0"
+                                        max="10">
+                                </form>
+                            </div>
+                            <button class="btn bt-g">
+                                <i class="bi bi-cart"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-light border border-2">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-3 d-flex flex-column align-items-center main p-2" style="width:300px; height:400px;">
+                    <img src="ASSET/Product/10.png" alt="" class="mt-3">
+                    <div class="d-flex flex-column align-items-center">
+                        <div>
+                            <p>Whole Wheat sandwich Bread</p>
+                        </div>
+                        <div class="d-flex gap-2 align-items-center">
+                            <div class="star">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                            </div>
+                            <span>(222)</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 mt-2">
+                            <p><del>$24.00</del></p>
+                            <p class="fw-bold">$18.00</p>
+                            <p class="border border-1 text-muted px-2" style="font-size:14px;">10% OFF</p>
+                        </div>
+                        <div class="d-flex g hd">
+                            <div style="display:inline-block;">
+                                <form action="">
+                                    <input type="number" class="form-control" value="1" style="width: 60px;" min="0"
+                                        max="10">
+                                </form>
+                            </div>
+                            <button class="btn bt-g">
+                                <i class="bi bi-cart"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-light border border-2">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+            </div>
+        </div>
+    </section>
+
+
+    <section class="container-lg my-5">
+        <div class="dbg py-5">
+            <div class="row px-5 d-flex justify-content-center align-items-center">
+                <div class="col-md-5 text-light mb-2">
+                    <h3 class="display-5 fw-medium">Get 25% Discount on your first purchase!</h3>
+                    <p>Just Sign Up & Register it now to become member.</p>
+                </div>
+                <div class="col-md-5">
+                    <form action="">
+                        <input type="text" class="form-control mb-3" placeholder="Name">
+                        <input type="text" class="form-control mb-3" placeholder="Email Address">
+                        <input type="button" class="btn btn-dark form-control mb-3" value="Submit">
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section>
+        <div class="container-lg">
+            <div class="row">
+                <div class="col-md-12 my-4 d-flex justify-content-between align-items-center flex-wrap">
+                    <h3 class="fw-bold">Most popular products</h3>
+                    <div class="d-flex gap-2">
+                        <button class="btn bt-g">VIEW All</button>
+                        <div class="swiper">
+                            <button class="btn btn-light disabled"><i class="bi bi-chevron-left"></i></button>
+                            <button class="btn btn-light "><i class="bi bi-chevron-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row gap-4 d-flex justify-content-center p-3" style="overflow: hidden; height: 450px;">
+                <div class="col-md-3 d-flex flex-column align-items-center main p-2" style="width:300px; height:400px;">
+                    <img src="ASSET/Product/11.png" alt="" class="mt-3">
+                    <div class="d-flex flex-column align-items-center">
+                        <div>
+                            <p>Whole Wheat sandwich Bread</p>
+                        </div>
+                        <div class="d-flex gap-2 align-items-center">
+                            <div class="star">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                            </div>
+                            <span>(222)</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 mt-2">
+                            <p><del>$24.00</del></p>
+                            <p class="fw-bold">$18.00</p>
+                            <p class="border border-1 text-muted px-2" style="font-size:14px;">10% OFF</p>
+                        </div>
+                        <div class="d-flex g hd">
+                            <div style="display:inline-block;">
+                                <form action="">
+                                    <input type="number" class="form-control" value="1" style="width: 60px;" min="0"
+                                        max="10">
+                                </form>
+                            </div>
+                            <button class="btn bt-g">
+                                <i class="bi bi-cart"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-light border border-2">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-3 d-flex flex-column align-items-center main p-2" style="width:300px; height:400px;">
+                    <img src="ASSET/Product/12.png" alt="" class="mt-3">
+                    <div class="d-flex flex-column align-items-center">
+                        <div>
+                            <p>Whole Wheat sandwich Bread</p>
+                        </div>
+                        <div class="d-flex gap-2 align-items-center">
+                            <div class="star">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                            </div>
+                            <span>(222)</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 mt-2">
+                            <p><del>$24.00</del></p>
+                            <p class="fw-bold">$18.00</p>
+                            <p class="border border-1 text-muted px-2" style="font-size:14px;">10% OFF</p>
+                        </div>
+                        <div class="d-flex g hd">
+                            <div style="display:inline-block;">
+                                <form action="">
+                                    <input type="number" class="form-control" value="1" style="width: 60px;" min="0"
+                                        max="10">
+                                </form>
+                            </div>
+                            <button class="btn bt-g">
+                                <i class="bi bi-cart"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-light border border-2">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-3 d-flex flex-column align-items-center main p-2" style="width:300px; height:400px;">
+                    <img src="ASSET/Product/13.png" alt="" class="mt-3">
+                    <div class="d-flex flex-column align-items-center">
+                        <div>
+                            <p>Whole Wheat sandwich Bread</p>
+                        </div>
+                        <div class="d-flex gap-2 align-items-center">
+                            <div class="star">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                            </div>
+                            <span>(222)</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 mt-2">
+                            <p><del>$24.00</del></p>
+                            <p class="fw-bold">$18.00</p>
+                            <p class="border border-1 text-muted px-2" style="font-size:14px;">10% OFF</p>
+                        </div>
+                        <div class="d-flex g hd">
+                            <div style="display:inline-block;">
+                                <form action="">
+                                    <input type="number" class="form-control" value="1" style="width: 60px;" min="0"
+                                        max="10">
+                                </form>
+                            </div>
+                            <button class="btn bt-g">
+                                <i class="bi bi-cart"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-light border border-2">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-3 d-flex flex-column align-items-center main p-2" style="width:300px; height:400px;">
+                    <img src="ASSET/Product/14.png" alt="" class="mt-3">
+                    <div class="d-flex flex-column align-items-center">
+                        <div>
+                            <p>Whole Wheat sandwich Bread</p>
+                        </div>
+                        <div class="d-flex gap-2 align-items-center">
+                            <div class="star">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                            </div>
+                            <span>(222)</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 mt-2">
+                            <p><del>$24.00</del></p>
+                            <p class="fw-bold">$18.00</p>
+                            <p class="border border-1 text-muted px-2" style="font-size:14px;">10% OFF</p>
+                        </div>
+                        <div class="d-flex g hd">
+                            <div style="display:inline-block;">
+                                <form action="">
+                                    <input type="number" class="form-control" value="1" style="width: 60px;" min="0"
+                                        max="10">
+                                </form>
+                            </div>
+                            <button class="btn bt-g">
+                                <i class="bi bi-cart"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-light border border-2">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+            </div>
+        </div>
+    </section>
+
+
+    <section class="mt-5">
+        <div class="container-lg">
+            <div class="row">
+                <div class="col-md-12 my-4 d-flex justify-content-between align-items-center flex-wrap">
+                    <h3 class="fw-bold">Just arrived</h3>
+                    <div class="d-flex gap-2">
+                        <button class="btn bt-g">VIEW All</button>
+                        <div class="swiper">
+                            <button class="btn btn-light disabled"><i class="bi bi-chevron-left"></i></button>
+                            <button class="btn btn-light "><i class="bi bi-chevron-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row gap-4 d-flex justify-content-center p-3" style="overflow: hidden; height: 450px;">
+                <div class="col-md-3 d-flex flex-column align-items-center main p-2" style="width:300px; height:400px;">
+                    <img src="ASSET/Product/15.png" alt="" class="mt-3">
+                    <div class="d-flex flex-column align-items-center">
+                        <div>
+                            <p>Whole Wheat sandwich Bread</p>
+                        </div>
+                        <div class="d-flex gap-2 align-items-center">
+                            <div class="star">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                            </div>
+                            <span>(222)</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 mt-2">
+                            <p><del>$24.00</del></p>
+                            <p class="fw-bold">$18.00</p>
+                            <p class="border border-1 text-muted px-2" style="font-size:14px;">10% OFF</p>
+                        </div>
+                        <div class="d-flex g hd">
+                            <div style="display:inline-block;">
+                                <form action="">
+                                    <input type="number" class="form-control" value="1" style="width: 60px;" min="0"
+                                        max="10">
+                                </form>
+                            </div>
+                            <button class="btn bt-g">
+                                <i class="bi bi-cart"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-light border border-2">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-3 d-flex flex-column align-items-center main p-2" style="width:300px; height:400px;">
+                    <img src="ASSET/Product/16.png" alt="" class="mt-3">
+                    <div class="d-flex flex-column align-items-center">
+                        <div>
+                            <p>Whole Wheat sandwich Bread</p>
+                        </div>
+                        <div class="d-flex gap-2 align-items-center">
+                            <div class="star">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                            </div>
+                            <span>(222)</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 mt-2">
+                            <p><del>$24.00</del></p>
+                            <p class="fw-bold">$18.00</p>
+                            <p class="border border-1 text-muted px-2" style="font-size:14px;">10% OFF</p>
+                        </div>
+                        <div class="d-flex g hd">
+                            <div style="display:inline-block;">
+                                <form action="">
+                                    <input type="number" class="form-control" value="1" style="width: 60px;" min="0"
+                                        max="10">
+                                </form>
+                            </div>
+                            <button class="btn bt-g">
+                                <i class="bi bi-cart"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-light border border-2">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-3 d-flex flex-column align-items-center main p-2" style="width:300px; height:400px;">
+                    <img src="ASSET/Product/17.png" alt="" class="mt-3">
+                    <div class="d-flex flex-column align-items-center">
+                        <div>
+                            <p>Whole Wheat sandwich Bread</p>
+                        </div>
+                        <div class="d-flex gap-2 align-items-center">
+                            <div class="star">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                            </div>
+                            <span>(222)</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 mt-2">
+                            <p><del>$24.00</del></p>
+                            <p class="fw-bold">$18.00</p>
+                            <p class="border border-1 text-muted px-2" style="font-size:14px;">10% OFF</p>
+                        </div>
+                        <div class="d-flex g hd">
+                            <div style="display:inline-block;">
+                                <form action="">
+                                    <input type="number" class="form-control" value="1" style="width: 60px;" min="0"
+                                        max="10">
+                                </form>
+                            </div>
+                            <button class="btn bt-g">
+                                <i class="bi bi-cart"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-light border border-2">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-3 d-flex flex-column align-items-center main p-2" style="width:300px; height:400px;">
+                    <img src="ASSET/Product/18.png" alt="" class="mt-3">
+                    <div class="d-flex flex-column align-items-center">
+                        <div>
+                            <p>Whole Wheat sandwich Bread</p>
+                        </div>
+                        <div class="d-flex gap-2 align-items-center">
+                            <div class="star">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                            </div>
+                            <span>(222)</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 mt-2">
+                            <p><del>$24.00</del></p>
+                            <p class="fw-bold">$18.00</p>
+                            <p class="border border-1 text-muted px-2" style="font-size:14px;">10% OFF</p>
+                        </div>
+                        <div class="d-flex g hd">
+                            <div style="display:inline-block;">
+                                <form action="">
+                                    <input type="number" class="form-control" value="1" style="width: 60px;" min="0"
+                                        max="10">
+                                </form>
+                            </div>
+                            <button class="btn bt-g">
+                                <i class="bi bi-cart"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-light border border-2">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+            </div>
+        </div>
+    </section>
+
+
+    <section>
+        <div class="container-lg">
+            <div class="row">
+                <div class="col-md-12 mb-4 mt-5 d-flex justify-content-between align-items-center flex-wrap">
+                    <h3 class="fw-bold">Our Recent Blog</h3>
+                    <button class="btn bt-g">VIEW All</button>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4 mb-5">
+                    <div class="card p-3 border border-0"
+                        style="height: 450px; box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.08);">
+                        <img class="card-img-top" src="ASSET/Blog/1.jpg" alt="Card image" style="width:100%">
+                        <div class="card-body">
+                            <div class="text-muted d-flex align-items-center gap-3" style="font-size: 13px;">
+                                <span><i class="bi bi-calendar"></i> 22 AUG 2021</span>
+                                <span><i class="bi bi-folder-fill"></i> TIPS AND TRICKS</span>
+                            </div>
+                            <h4 class="card-title mt-2">Top 10 casual look ideas to dress up your kids</h4>
+                            <p class="card-text">SLorem ipsum dolor sit amet, consectetur adipi elit. Aliquet eleifend
+                                viverra enim tincidunt donec quam. A in arcu, hendrerit neque dolor morbi...
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-4 mb-5">
+                    <div class="card p-3 border border-0"
+                        style="height: 450px; box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.08);">
+                        <img class="card-img-top" src="ASSET/Blog/2.jpg" alt="Card image" style="width:100%">
+                        <div class="card-body">
+                            <div class="text-muted d-flex align-items-center gap-3" style="font-size: 13px;">
+                                <span><i class="bi bi-calendar"></i> 22 AUG 2021</span>
+                                <span><i class="bi bi-folder-fill"></i> TIPS AND TRICKS</span>
+                            </div>
+                            <h4 class="card-title mt-2">Latest trends of wearing street wears supremely</h4>
+                            <p class="card-text">SLorem ipsum dolor sit amet, consectetur adipi elit. Aliquet eleifend
+                                viverra enim tincidunt donec quam. A in arcu, hendrerit neque dolor morbi...
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-4 mb-5">
+                    <div class="card p-3 border border-0"
+                        style="height: 450px; box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.08);">
+                        <img class="card-img-top" src="ASSET/Blog/3.jpg" alt="Card image" style="width:100%">
+                        <div class="card-body">
+                            <div class="text-muted d-flex align-items-center gap-3" style="font-size: 13px;">
+                                <span><i class="bi bi-calendar"></i> 22 AUG 2021</span>
+                                <span><i class="bi bi-folder-fill"></i> TIPS AND TRICKS</span>
+                            </div>
+                            <h4 class="card-title mt-2">10 Different Types of comfortable clothes ideas for women</h4>
+                            <p class="card-text">SLorem ipsum dolor sit amet, consectetur adipi elit. Aliquet eleifend
+                                viverra enim tincidunt donec quam. A in arcu, hendrerit neque dolor morbi...
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section>
+        <div class="container-lg my-5">
+            <div class="bg-warning rounded-5 px-5">
+                <div class="row d-flex justify-content-center">
+                    <div class="col-md-4 d-flex flex-column justify-content-center mt-5">
+                        <h2 class="fw-500">Download Organic App</h2>
+                        <p class="text-secondary">Online Orders made easy, fast and reliable</p>
+                        <div class="d-flex gap-2 flex-wrap">
+                            <a href="#">
+                                <img src="ASSET/app/apple.png" alt="">
+                            </a>
+                            <a href="#">
+                                <img src="ASSET/app/playstore.png" alt="">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-md-5 mt-5">
+                        <img src="ASSET/app/mobile.png" alt="" width="400px" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section>
+        <div class="container-lg">
+            <h2 class="my-2">People are also looking for</h2>
+            <div class="my-4">
+                <a href="#" class="btn btn-warning me-2 mb-2 searches text-muted">Blue diamon almonds</a>
+                <a href="#" class="btn btn-warning me-2 mb-2 searches text-muted">Angie's Boomchickapop Corn</a>
+                <a href="#" class="btn btn-warning me-2 mb-2 searches text-muted">Salty kettle Corn</a>
+                <a href="#" class="btn btn-warning me-2 mb-2 searches text-muted">Chobani Greek Yogurt</a>
+                <a href="#" class="btn btn-warning me-2 mb-2 searches text-muted">Sweet Vanilla Yogurt</a>
+                <a href="#" class="btn btn-warning me-2 mb-2 searches text-muted">Warrior Blend Organic</a>
+                <a href="#" class="btn btn-warning me-2 mb-2 searches text-muted">Foster Farms Takeout Crispy wings</a>
+                <a href="#" class="btn btn-warning me-2 mb-2 searches text-muted">Chao Cheese Creamy</a>
+                <a href="#" class="btn btn-warning me-2 mb-2 searches text-muted">Chicken meatballs</a>
+                <a href="#" class="btn btn-warning me-2 mb-2 searches text-muted">Chobani Greek Yogurt</a>
+                <a href="#" class="btn btn-warning me-2 mb-2 searches text-muted">Salty kettle Corn</a>
+                <a href="#" class="btn btn-warning me-2 mb-2 searches text-muted">Angie's Boomchickapop Corn</a>
+                <a href="#" class="btn btn-warning me-2 mb-2 searches text-muted">Blue diamon almonds</a>
+                <a href="#" class="btn btn-warning me-2 mb-2 searches text-muted">Chicken meatballs</a>
+                <a href="#" class="btn btn-warning me-2 mb-2 searches text-muted">Chao Cheese Creamy</a>
+                <a href="#" class="btn btn-warning me-2 mb-2 searches text-muted">Sweet Vanilla Yogurt</a>
+                <a href="#" class="btn btn-warning me-2 mb-2 searches text-muted">Foster Farms Takeout Crispy wings</a>
+                <a href="#" class="btn btn-warning me-2 mb-2 searches text-muted">Blue diamon almonds</a>
+            </div>
+        </div>
+    </section>
+
+
+    <section>
+        <div class="container-lg my-5">
+            <div class="row gap-2">
+                <div class="col-md">
+                    <div class="card">
+                        <div class="card-body">
+                            <i class="bi bi-box-seam" style="font-size: 20px;"></i>
+                            <h5 class="card-title mt-3">Free delivery</h5>
+                            <p class="card-text text-muted">Lorem ipsum dolor sit amet, consectetur adipi elit.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md">
+                    <div class="card">
+                        <div class="card-body">
+                            <i class="bi bi-shield-lock" style="font-size: 20px;"></i>
+                            <h5 class="card-title mt-3">100% secure payment</h5>
+                            <p class="card-text text-muted">Lorem ipsum dolor sit amet, consectetur adipi elit.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md">
+                    <div class="card">
+                        <div class="card-body">
+                            <i class="bi bi-check2-square" style="font-size: 20px;"></i>
+                            <h5 class="card-title mt-3">Quality guarantee</h5>
+                            <p class="card-text text-muted">Lorem ipsum dolor sit amet, consectetur adipi elit.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md">
+                    <div class="card">
+                        <div class="card-body">
+                            <i class="bi bi-patch-check" style="font-size: 20px;"></i>
+                            <h5 class="card-title mt-3">guaranteed savings</h5>
+                            <p class="card-text text-muted">Lorem ipsum dolor sit amet, consectetur adipi elit.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md">
+                    <div class="card">
+                        <div class="card-body">
+                            <i class="bi bi-box2-heart" style="font-size: 20px;"></i>
+                            <h5 class="card-title mt-3">Daily offers</h5>
+                            <p class="card-text text-muted  ">Lorem ipsum dolor sit amet, consectetur adipi elit.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+
+
+    <section class="container-lg">
+        <div class="row gap-1">
+            <div class="col-md">
+                <img src="ASSET/logo.svg" alt="ORGANIC logo" width="225px">
+                <div class="logos mt-3 gap-1">
+                    <button class="btn btn-outline-secondary"><i class="bi bi-facebook"></i></button>
+                    <button class="btn btn-outline-secondary"><i class="bi bi-twitter-x"></i></button>
+                    <button class="btn btn-outline-secondary"><i class="bi bi-youtube"></i></button>
+                    <button class="btn btn-outline-secondary"><i class="bi bi-instagram"></i></button>
+                    <button class="btn btn-outline-secondary"><i class="bi bi-amazon"></i></button>
+                </div>
+            </div>
+            <div class="col-md ft">
+                <h4>Organic</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Conditions</a></li>
+                    <li><a href="#">Our Journals</a></li>
+                    <li><a href="#">Carrers</a></li>
+                    <li><a href="#">Affiliate Programme</a></li>
+                    <li><a href="#">Ultras Press</a></li>
+                </ul>
+            </div>
+            <div class="col-md ft">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Offers</a></li>
+                    <li><a href="#">Discount Coupons</a></li>
+                    <li><a href="#">Stores</a></li>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Info</a></li>
+                </ul>
+            </div>
+            <div class="col-md ft">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Returns & Refunds</a></li>
+                    <li><a href="#">Cookie Guidelines</a></li>
+                    <li><a href="#">Delivery Information</a></li>
+                </ul>
+            </div>
+            <div class="col-md">
+                <h4>Subscribe Us</h4>
+                <p class="text=-muted">Subscribe to our newsletter to get updates about our grand offers.</p>
+                <form action="">
+                    <div class="input-group">
+                        <input type="text" class="form-control" placeholder="Enter your email">
+                        <button class="btn btn-dark" type="submit">Subscribe</button>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <section>
+        <div class="container-lg mt-5">
+            <div class="d-flex justify-content-between text-muted ftb flex-wrap">
+                <p>&copy; 2024 Organic. All rights reserved.</p>
+                <p>HTML Template by <a href="#">TemplatesJungle</a> Distributed By <a href="#">ThemeWagon</a></p>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
